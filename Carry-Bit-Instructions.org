@@ -1,6 +1,0 @@
-|Opcode|Description|
-|-+-|
-|STC|Set Carry|
-|SCHG|Exchange Registers|
-|XTHL|Exchange Stack|
-|SPHL|Load SP From H and L|
