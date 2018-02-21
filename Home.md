@@ -7,3 +7,5 @@ Welcome to the CPU-Emulators wiki!
 [Space Invaders Disassembly](http://computerarcheology.com/Arcade/SpaceInvaders/Code.html)
 
 [Hardware](http://www.brentradio.com/SpaceInvaders.htm)
+
+[Actual game play](https://www.youtube.com/watch?v=H4spsw_sxKc)
